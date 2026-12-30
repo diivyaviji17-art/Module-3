@@ -21,3 +21,4 @@ print("Is 8 present in the tuple?", check_8)
 <img width="485" height="132" alt="Screenshot 2026-12-30 144403" src="https://github.com/user-attachments/assets/e4ad5c05-6e7d-431f-8862-7697df0c053d" />
 
 ## Result
+The program successfully checks whether the element 'n' and the number 8 exist in the tuple using the in operator.
